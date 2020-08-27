@@ -11,7 +11,7 @@ $ git clone https://github.com/duanyytop/ckb-oracle-bridge
 $ cd ckb-oracle-bridge
 $ yarn bootstrap
 ```
-3. Add `ckb-node-url` and `ckb-websoket-url` to `.env` file which can be copied from `.env.example`
+3. Update `ckb-node-url` and `ckb-websoket-url` to `.env` file which can be copied from `server/.env.example`
 4. `yarn start:server` command will make the development environment work well
 5. [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) can make the production environment work well
 ```
@@ -22,6 +22,7 @@ pm2 start --name ckb-oracle-bridge-server 'yarn start:server'
 
 ### Client
 
+1. Update `VUE_APP_SERVER_URL` with server URL to `.env` file which can be copied from `client/.env.example`
 1. Running `yarn start:client` will make the development environment work well
 2. Running `yarn build:client` will compile and minify for production in `dist` directory
 3. Nginx or [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) and [serve](https://github.com/zeit/serve) can make the production environment work well
