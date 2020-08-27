@@ -18,7 +18,7 @@ $ yarn bootstrap
 // For example
 pm2 start --name ckb-oracle-bridge-server 'yarn start:server'
 ```
-6. The server needs time to indexer ckb blockchain data and `indexer tip number: 0x5f47a --- ckb node tip number: 0x5f47a`(ckb-node and ckb-indexer sync completely) will be displayed when the indexer is over
+6. The server needs time to indexer ckb blockchain data and `indexer tip number: 0x5f47a --- ckb node tip number: 0x5f47a`(`ckb-node` and `ckb-indexer` sync completely) will be displayed.
 
 ### Client
 
