@@ -22,7 +22,7 @@ pm2 start --name ckb-oracle-bridge-server 'yarn start:server'
 
 ### Client
 
-1. Update `VUE_APP_SERVER_URL` with server URL to `.env` file which can be copied from `client/.env.example`
+1. Update `VUE_APP_SERVER_URL` with the above server URL to `.env` file which can be copied from `client/.env.example`
 1. Running `yarn start:client` will make the development environment work well
 2. Running `yarn build:client` will compile and minify for production in `dist` directory
 3. Nginx or [PM2](https://pm2.keymetrics.io/docs/usage/quick-start/) and [serve](https://github.com/zeit/serve) can make the production environment work well
